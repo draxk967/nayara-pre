@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/check-payment/:id", "destination": "/api/check-payment/[id]" }
+  ]
+}

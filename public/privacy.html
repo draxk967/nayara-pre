@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="pt-BR" data-ct="privacy" dir="ltr" style="--ct-bg:oklch(98.5% 0 90);--ct-surface:oklch(100% 0 0);--ct-surface-2:oklch(96% 0 90);--ct-border:oklch(88% 0 90);--ct-text:oklch(22% 0 90);--ct-muted:oklch(50% 0 90);--ct-lock:oklch(98.5% 0 90/.72);--ct-tile:oklch(95.5% 0 90);--ct-tile-mark:oklch(99.4% 0 90);--ct-accent:oklch(72% 0.16 55);--ct-accent-fg:oklch(100% 0 0);--ct-accent-grad:linear-gradient(45deg,#f68d3d 0%,#f69347 3%,#f7a96c 17%,#f9b887 30%,#f9c298 41%,#fac69e 50%,#f9c09d 67%,#f8af9a 88%,#f7a499 100%);--ct-accent-grad-fg:oklch(18% 0 90);--ct-accent-2:oklch(56% 0.14 250);--ct-online:oklch(72% 0.17 150);--ct-save:oklch(63% 0.16 150);--ct-save-bg:oklch(96% 0.04 150);color-scheme:light;--erro-linha:oklch(60% 0.21 25);--erro-texto:oklch(52% 0.20 25);--ct-faixa:rgb(255 255 255/.9);">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<meta name="robots" content="noindex,nofollow"/>
+<title>Nayara VIP</title>
+<meta name="description" content="Pagamento seguro, com o acesso liberado assim que o pagamento for confirmado. Conte&#250;do exclusivo da Nayara."/>
+<meta property="og:type" content="profile"/>
+<meta property="og:locale" content="pt_BR"/>
+<meta property="og:title" content="Nayara VIP"/>
+<meta property="og:description" content="Acesso exclusivo ao conte&#250;do da Nayara"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Nayara VIP"/>
+<link rel="icon" href="data:,"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scrollbar-width:thin;scrollbar-color:var(--ct-border) transparent}
+body{
+  background:var(--ct-bg);
+  color:var(--ct-text);
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+  min-height:100dvh;
+  margin:0;
+}
+.ct-perfil{
+  font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+.ct-pagina img:not([data-livre]),.ct-pagina video{
+  -webkit-touch-callout:none;-webkit-user-drag:none;-webkit-user-select:none;user-select:none;
+}
+img{display:block;max-width:100%}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;padding:0}
+a{color:inherit;text-decoration:none}
+
+/* ── Page wrapper ── */
+.ct-page{display:flex;flex-direction:column;min-height:100dvh}
+
+/* ── Header bar ── */
+.ct-topbar{
+  position:sticky;top:0;z-index:50;
+  display:flex;align-items:center;justify-content:center;gap:.5rem;
+  height:48px;padding:0 1rem;
+  background:var(--ct-surface);
+  border-bottom:1px solid var(--ct-border);
+  position:relative;
+}
+.ct-topbar-inner{
+  position:relative;display:flex;align-items:center;justify-content:center;gap:.5rem;
+  width:100%;
+}
+.ct-topbar-avatar{width:28px;height:28px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.ct-topbar-name{font-size:.875rem;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ── Main content ── */
+.ct-main{flex:1;max-width:600px;width:100%;margin:0 auto;padding:0}
+.ct-content-outer{padding:8px 1rem 3rem;width:100%}
+.ct-cards-col{display:flex;flex-direction:column;gap:1rem;max-width:716px;width:100%;margin:0 auto}
+
+/* ═══════════════════════════════════════════════════
+   CARD 1: Profile + Offer + Promos + Subscriber
+   (all inside ONE card, as in original)
+   ═══════════════════════════════════════════════════ */
+.ct-main-card{
+  background:var(--ct-surface);
+  border:1px solid var(--ct-border);
+  border-radius:1.5rem;
+  overflow:hidden;
+}
+
+/* Cover */
+.ct-cover-wrap{
+  position:relative;overflow:hidden;height:88px;
+  background:var(--ct-surface-2);
+  border-top-left-radius:1.5rem;border-top-right-radius:1.5rem;
+}
+@media(min-width:480px){.ct-cover-wrap{height:140px}}
+@media(min-width:600px){.ct-cover-wrap{height:180px}}
+.ct-cover-btn{display:block;width:100%;height:100%;cursor:pointer;background:none;border:none;padding:0}
+.ct-cover-img{width:100%;height:100%;display:block;object-fit:cover}
+
+/* Avatar + stats row */
+.ct-avatar-row{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  padding:0 1rem;margin-top:-2.5rem;margin-bottom:.5rem;position:relative;z-index:1;
+}
+.ct-avatar-wrap{position:relative;width:80px;height:80px}
+.ct-avatar-btn{
+  display:block;width:100%;height:100%;cursor:pointer;
+  background:none;border:none;padding:0;
+  border-radius:50%;overflow:hidden;
+  outline-color:var(--ct-surface);
+}
+.ct-avatar{
+  width:80px;height:80px;border-radius:50%;object-fit:cover;
+  border:3px solid var(--ct-surface);
+}
+.ct-online-dot{
+  position:absolute;bottom:2px;right:2px;
+  width:14px;height:14px;border-radius:50%;
+  background:var(--ct-online);
+  border:2.5px solid var(--ct-surface);
+}
+.ct-online-dot::after{
+  content:'';position:absolute;inset:0;border-radius:50%;
+  background:var(--ct-online);
+  animation:ct-pulse 2s ease-in-out infinite;
+}
+@keyframes ct-pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0;transform:scale(1.5)}}
+
+.ct-stats{display:flex;gap:.75rem;align-items:center;padding-bottom:.25rem}
+.ct-stat{display:flex;align-items:center;gap:.25rem;font-size:.75rem;color:var(--ct-muted)}
+.ct-stat svg{width:14px;height:14px;flex-shrink:0}
+
+/* Info block */
+.ct-info{display:flex;flex-direction:column;align-items:flex-start;padding:.625rem 1rem 1rem;overflow:hidden}
+.ct-name{font-size:1.125rem;font-weight:700;line-height:1.3;letter-spacing:-.01em;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ct-username{font-size:.8125rem;color:var(--ct-muted);margin-top:.0625rem;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ct-bio-wrap{display:flex;flex-direction:column;align-items:flex-start;gap:.25rem;margin-top:.5rem;width:100%}
+.ct-bio{font-size:.8125rem;line-height:1.5;color:var(--ct-text);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;width:100%}
+.ct-bio.expanded{-webkit-line-clamp:unset}
+.ct-read-more{font-size:.8125rem;font-weight:500;color:var(--ct-accent);display:inline-block;cursor:pointer;background:none;border:none;padding:0}
+.ct-read-more:hover{text-decoration:underline}
+
+/* ── Offer section (INSIDE main card, no separate border) ── */
+.ct-offer-section{padding:0 .5rem 1rem}
+.ct-offer{
+  display:flex;flex-direction:column;align-items:stretch;gap:.625rem;
+  width:100%;text-align:left;
+  background:transparent;border:none;
+  padding:1.25rem 1rem;border-radius:1rem;
+  cursor:pointer;
+  transition:opacity .15s;
+}
+.ct-offer:hover{opacity:.9}
+
+.ct-offer-header{display:flex;align-items:center;gap:.375rem;font-size:.9375rem;font-weight:700;letter-spacing:-.01em}
+.ct-offer-header svg{width:18px;height:18px;color:var(--ct-accent);flex-shrink:0}
+
+.ct-testimonial{display:flex;align-items:flex-start;gap:.5rem;padding-top:1rem}
+.ct-testimonial-avatar{width:28px;height:28px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.ct-testimonial-text{
+  font-size:.8125rem;line-height:1.45;color:var(--ct-muted);
+  background:var(--ct-surface-2);border-radius:.5rem;padding:.5rem .75rem;
+  flex:1;max-width:100%;
+}
+
+.ct-offer-cta-wrap{position:relative}
+.ct-save-badge{
+  position:absolute;top:-10px;left:50%;transform:translateX(-50%);z-index:1;
+  display:inline-block;padding:2px 10px;border-radius:999px;
+  font-size:.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;
+  background:var(--ct-save-bg);color:var(--ct-save);
+  white-space:nowrap;
+}
+.ct-offer-cta{
+  display:flex;align-items:center;justify-content:center;
+  width:100%;height:47px;
+  font-size:.9375rem;font-weight:700;letter-spacing:.01em;
+  border-radius:30px;
+  border:1.11px solid transparent;
+  background-image:var(--ct-accent-grad);color:var(--ct-accent-grad-fg);
+  transition:filter .15s;
+}
+.ct-offer-cta:hover{filter:brightness(1.04)}
+
+.ct-offer-price{display:flex;align-items:center;justify-content:center;gap:.375rem;margin-top:.125rem;font-size:.75rem;color:var(--ct-muted)}
+.ct-offer-price .original{text-decoration:line-through}
+
+/* ── Promotions (INSIDE main card) ── */
+.ct-promos-section{padding:0 1rem 1.5rem}
+.ct-promos-toggle{
+  display:flex;align-items:center;justify-content:space-between;
+  width:100%;padding:.5rem 0;
+  font-size:.9375rem;font-weight:700;letter-spacing:-.01em;
+}
+.ct-promos-toggle .ct-chevron{width:14px;height:14px;fill:var(--ct-muted);transition:transform .2s;opacity:.4}
+.ct-promos-toggle.open .ct-chevron{transform:rotate(180deg)}
+.ct-promos-list{
+  display:grid;grid-template-rows:1fr;opacity:1;
+  overflow:hidden;
+  transition:grid-template-rows .4s cubic-bezier(.16,1,.3,1),opacity .3s;
+}
+.ct-promos-list.collapsed{grid-template-rows:0fr;opacity:0}
+.ct-promos-inner{min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:.5rem}
+.ct-promo-btn{
+  display:flex;align-items:center;justify-content:space-between;
+  width:100%;height:47px;padding:0 25px;
+  border-radius:30px;
+  background-image:var(--ct-accent-grad);color:var(--ct-accent-grad-fg);
+  font-size:.875rem;font-weight:600;
+  transition:filter .15s;
+}
+.ct-promo-btn:hover{filter:brightness(.98)}
+.ct-promo-btn .price{font-weight:700}
+
+/* ── Already subscriber (INSIDE main card) ── */
+.ct-subscriber-section{margin-top:-.5rem;padding:0 1rem 1.25rem}
+.ct-subscriber{
+  display:flex;align-items:center;justify-content:center;
+  width:100%;height:2.75rem;
+  border:1px solid var(--ct-border);border-radius:1rem;
+  font-size:.8125rem;font-weight:500;color:var(--ct-muted);
+  transition:color .15s,background-color .15s,border-color .15s;
+  background:none;cursor:pointer;
+}
+.ct-subscriber:hover{background-color:var(--ct-surface-2)}
+
+/* ═══════════════════════════════════════════════════
+   CARD 2: Tabs
+   ═══════════════════════════════════════════════════ */
+.ct-tabs{
+  display:flex;flex-wrap:wrap;align-content:center;align-items:center;
+  background:var(--ct-surface);border:1px solid var(--ct-border);border-radius:1rem;
+  overflow:hidden;padding-top:2px;
+}
+.ct-tab-wrap{flex:1;display:inline-flex;flex-direction:column;align-items:flex-start}
+.ct-tab{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  width:100%;height:3.5rem;
+  font-size:.8125rem;font-weight:500;
+  color:var(--ct-muted);
+  background:none;cursor:pointer;
+  white-space:nowrap;line-height:18px;
+  transition:color .15s;
+}
+.ct-tab.active{color:var(--ct-accent)}
+.ct-tab svg{width:14px;height:14px;flex-shrink:0}
+
+/* ═══════════════════════════════════════════════════
+   CARD 3: Locked post
+   ═══════════════════════════════════════════════════ */
+.ct-post{
+  background:var(--ct-surface);border:1px solid var(--ct-border);border-radius:1rem;
+  overflow:hidden;
+}
+.ct-post-header{display:flex;align-items:flex-start;justify-content:space-between;padding:1.5rem 1.25rem .5rem}
+.ct-post-header-left{display:flex;align-items:center;gap:.5rem}
+.ct-post-header-avatar{width:32px;height:32px;border-radius:50%;object-fit:cover;border:1px solid var(--ct-border);flex-shrink:0}
+.ct-post-header-info{display:flex;flex-direction:column}
+.ct-post-header-name{font-size:.8125rem;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ct-post-header-user{font-size:.75rem;color:var(--ct-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ct-post-dots{color:var(--ct-muted)}
+.ct-post-dots svg{width:5px;height:20px}
+
+.ct-locked-btn{display:block;width:100%;cursor:pointer;background:none;border:none;padding:0;position:relative}
+.ct-locked{
+  position:relative;
+  height:406px;max-height:62vh;
+  background:var(--ct-tile);color:var(--ct-tile-mark);
+  display:flex;align-items:center;justify-content:center;flex-direction:column;
+  overflow:hidden;
+}
+.ct-locked-pattern{position:absolute;inset:0;width:100%;height:100%}
+.ct-locked-content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.75rem;color:var(--ct-muted)}
+.ct-locked-content svg.padlock{width:44px;height:50px;opacity:.45}
+.ct-locked-stats{display:flex;gap:.75rem;font-size:.75rem;opacity:.7}
+.ct-locked-stats span{display:flex;align-items:center;gap:.25rem}
+.ct-locked-stats svg{width:12px;height:12px}
+
+.ct-post-actions{display:flex;align-items:center;justify-content:space-between;padding:1.5rem 1.25rem .5rem}
+.ct-post-actions-left{display:flex;gap:.5rem;align-items:center}
+.ct-action-btn{color:var(--ct-muted);padding:.25rem;background:none;border:none;cursor:pointer;transition:color .15s}
+.ct-action-btn svg{width:22px;height:22px}
+
+/* ── Footer ── */
+.ct-footer{
+  margin-top:auto;padding:1.5rem 1.5rem 1rem;text-align:center;
+  color:var(--ct-muted);font-size:.6875rem;
+}
+.ct-footer-report{font-size:.6875rem;color:var(--ct-muted);text-decoration:underline;cursor:pointer;background:none;border:none;font-family:inherit}
+.ct-footer-disclaimer{margin-top:.5rem;line-height:1.5;max-width:360px;margin-left:auto;margin-right:auto}
+.ct-footer-copy{margin-top:.375rem;font-size:.625rem;opacity:.7}
+
+/* ═══════════════════════════════════════════════════
+   PAYMENT MODAL (PIX)
+   ═══════════════════════════════════════════════════ */
+.pix-overlay{
+  position:fixed;inset:0;z-index:100;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(0,0,0,.55);
+  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+  opacity:0;pointer-events:none;
+  transition:opacity .25s;
+}
+.pix-overlay.open{opacity:1;pointer-events:all}
+
+.pix-modal{
+  position:relative;
+  width:92%;max-width:400px;max-height:92vh;
+  background:var(--ct-surface);
+  border-radius:1rem;
+  overflow:hidden;overflow-y:auto;
+  box-shadow:0 12px 48px rgba(0,0,0,.18);
+  transform:translateY(16px);
+  transition:transform .3s cubic-bezier(.16,1,.3,1);
+}
+.pix-overlay.open .pix-modal{transform:translateY(0)}
+
+.pix-header{position:relative}
+.pix-header-cover{width:100%;height:72px;object-fit:cover;display:block}
+.pix-close{
+  position:absolute;top:8px;right:8px;
+  width:32px;height:32px;border-radius:50%;
+  background:rgba(0,0,0,.45);color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.25rem;line-height:1;
+  border:none;cursor:pointer;
+  transition:background .15s;z-index:1;
+}
+.pix-close:hover{background:rgba(0,0,0,.65)}
+
+.pix-header-profile{
+  display:flex;align-items:center;gap:.625rem;
+  padding:.75rem 1.25rem .5rem;
+  margin-top:-1.75rem;
+}
+.pix-header-avatar{
+  width:56px;height:56px;border-radius:50%;
+  object-fit:cover;border:3px solid var(--ct-surface);
+  flex-shrink:0;
+}
+.pix-header-info{display:flex;flex-direction:column}
+.pix-header-name{font-size:.9375rem;font-weight:600;line-height:1.3;padding-top:.75rem}
+.pix-header-user{font-size:.75rem;color:var(--ct-muted)}
+
+.pix-body{padding:1rem 1.25rem 1.5rem;display:flex;flex-direction:column;align-items:center}
+.pix-title{font-size:1.0625rem;font-weight:700;align-self:flex-start;margin-bottom:.125rem}
+.pix-plan{font-size:.8125rem;color:var(--ct-muted);align-self:flex-start;margin-bottom:.125rem}
+.pix-price{font-size:1.125rem;font-weight:700;align-self:flex-start;margin-bottom:1rem}
+
+.pix-qr-wrap{
+  display:flex;align-items:center;justify-content:center;
+  padding:1rem;margin-bottom:1rem;
+  border:1px solid var(--ct-border);border-radius:.75rem;
+  background:var(--ct-surface);
+}
+.pix-qr-wrap canvas{display:block;width:200px!important;height:200px!important}
+
+.pix-code-wrap{width:100%;margin-bottom:.75rem}
+.pix-code-input{
+  width:100%;padding:.625rem .875rem;
+  font-size:.75rem;font-family:monospace;
+  color:var(--ct-muted);
+  background:var(--ct-surface);
+  border:1px solid var(--ct-border);border-radius:30px;
+  outline:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+
+.pix-copy-btn{
+  display:flex;align-items:center;justify-content:center;
+  width:100%;height:47px;
+  font-size:.9375rem;font-weight:700;
+  border-radius:30px;
+  border:1.11px solid transparent;
+  background-image:var(--ct-accent-grad);color:var(--ct-accent-grad-fg);
+  cursor:pointer;font-family:inherit;
+  transition:filter .15s;
+  margin-bottom:.625rem;
+}
+.pix-copy-btn:hover{filter:brightness(1.04)}
+.pix-copy-btn.copied{background-image:none;background:var(--ct-save-bg);color:var(--ct-save);border-color:var(--ct-save)}
+
+.pix-check-btn{
+  display:flex;align-items:center;justify-content:center;gap:.375rem;
+  width:100%;height:2.75rem;
+  font-size:.8125rem;font-weight:500;font-family:inherit;
+  color:var(--ct-muted);
+  border:1px solid var(--ct-border);border-radius:30px;
+  background:none;cursor:pointer;
+  transition:color .15s,border-color .15s;
+  margin-bottom:.75rem;
+}
+.pix-check-btn:hover{color:var(--ct-text);border-color:var(--ct-text)}
+.pix-check-btn svg{width:16px;height:16px;flex-shrink:0}
+.pix-check-btn.checking{opacity:.6;pointer-events:none}
+.pix-check-btn.checking svg{animation:ct-spin 1s linear infinite}
+@keyframes ct-spin{to{transform:rotate(360deg)}}
+
+.pix-disclaimer{font-size:.75rem;color:var(--ct-muted);text-align:center;line-height:1.5}
+
+.pix-loading{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:1rem;padding:3rem 0;color:var(--ct-muted);font-size:.875rem;
+}
+.pix-spinner{
+  width:36px;height:36px;border:3px solid var(--ct-border);
+  border-top-color:var(--ct-accent);border-radius:50%;
+  animation:ct-spin 1s linear infinite;
+}
+
+.pix-success{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:.75rem;padding:2rem 0;
+}
+.pix-success-icon{
+  width:56px;height:56px;border-radius:50%;
+  background:var(--ct-save-bg);color:var(--ct-save);
+  display:flex;align-items:center;justify-content:center;
+}
+.pix-success-icon svg{width:28px;height:28px}
+.pix-success-text{font-size:1rem;font-weight:600;color:var(--ct-save)}
+.pix-success-sub{font-size:.8125rem;color:var(--ct-muted);text-align:center}
+
+.pix-error{color:var(--erro-texto);font-size:.8125rem;text-align:center;padding:.5rem 0}
+</style>
+</head>
+<body style="background:oklch(0.985 0 90);color:oklch(0.22 0 90);">
+<div class="ct-perfil ct-pagina ct-page">
+
+<!-- ── Top bar ── -->
+<header class="ct-topbar">
+  <div class="ct-topbar-inner">
+    <img class="ct-topbar-avatar" src="nayara-profile.jpg" alt="" width="28" height="28"/>
+    <span class="ct-topbar-name">Nayara Vigas</span>
+  </div>
+</header>
+
+<!-- ── Main ── -->
+<main class="ct-main">
+  <div class="ct-content-outer">
+    <div class="ct-cards-col">
+
+    <!-- ═══ CARD 1: Profile + Offer + Promos + Subscriber ═══ -->
+    <div class="ct-main-card">
+      <!-- Cover -->
+      <div class="ct-cover-wrap">
+        <button type="button" aria-label="Ver capa" class="ct-cover-btn">
+          <img class="ct-cover-img" src="nayara-cover.jpg" alt="" draggable="false"/>
+        </button>
+      </div>
+
+      <!-- Avatar + stats -->
+      <div class="ct-avatar-row">
+        <div class="ct-avatar-wrap">
+          <button type="button" aria-label="Ver foto do perfil" class="ct-avatar-btn" style="outline-color:var(--ct-surface);">
+            <img class="ct-avatar" src="nayara-profile.jpg" alt="" width="80" height="80" draggable="false"/>
+          </button>
+          <div class="ct-online-dot"></div>
+        </div>
+        <div class="ct-stats">
+          <span class="ct-stat">
+            <svg viewBox="0 0 17 14" fill="currentColor" aria-hidden="true"><path d="M3.25 1.75C2.766 1.75 2.375 2.141 2.375 2.625V9.007L4.226 7.156C4.653 6.729 5.345 6.729 5.774 7.156L7.625 9.007 11.226 5.406C11.653 4.979 12.345 4.979 12.774 5.406L14.625 7.257V2.625C14.625 2.141 14.234 1.75 13.75 1.75H3.25ZM2.375 10.243V11.375C2.375 11.859 2.766 12.25 3.25 12.25H4.382L7.007 9.625 5.156 7.774C5.071 7.689 4.932 7.689 4.847 7.774L2.375 10.243ZM12.156 6.024C12.071 5.939 11.932 5.939 11.847 6.024L5.618 12.25H13.75C14.234 12.25 14.625 11.859 14.625 11.375V8.493L12.156 6.024ZM1.5 2.625C1.5 1.66 2.285.875 3.25.875H13.75C14.715.875 15.5 1.66 15.5 2.625V11.375C15.5 12.34 14.715 13.125 13.75 13.125H3.25C2.285 13.125 1.5 12.34 1.5 11.375V2.625ZM5.875 3.938C5.875 3.821 5.829 3.71 5.747 3.628 5.665 3.546 5.554 3.5 5.438 3.5 5.321 3.5 5.21 3.546 5.128 3.628 5.046 3.71 5 3.821 5 3.938 5 4.054 5.046 4.165 5.128 4.247 5.21 4.329 5.321 4.375 5.438 4.375 5.554 4.375 5.665 4.329 5.747 4.247 5.829 4.165 5.875 4.054 5.875 3.938ZM4.125 3.938C4.125 3.589 4.263 3.256 4.509 3.009 4.756 2.763 5.089 2.625 5.438 2.625 5.786 2.625 6.119 2.763 6.366 3.009 6.612 3.256 6.75 3.589 6.75 3.938 6.75 4.286 6.612 4.619 6.366 4.866 6.119 5.112 5.786 5.25 5.438 5.25 5.089 5.25 4.756 5.112 4.509 4.866 4.263 4.619 4.125 4.286 4.125 3.938Z"/></svg>
+            <span>31</span>
+          </span>
+          <span class="ct-stat">
+            <svg viewBox="0 0 16 14" fill="currentColor" aria-hidden="true"><path d="M14.572 4.858V11.658C14.572 12.195 14.139 12.631 13.6 12.631H1.942C1.405 12.631.97 12.198.97 11.658V4.858H14.572ZM15.542 3.886V1.944C15.544.871 14.673 0 13.6 0H1.942C.871 0 0 .871 0 1.942V11.656C0 12.726.871 13.597 1.942 13.597H13.6C14.671 13.597 15.542 12.726 15.542 11.656V4.856 4.37 3.886ZM6.561 5.894C6.412 5.807 6.224 5.807 6.072 5.892 5.921 5.977 5.825 6.139 5.825 6.314V11.172C5.825 11.345 5.918 11.507 6.072 11.595 6.226 11.682 6.41 11.68 6.561 11.592L10.689 9.164C10.838 9.076 10.928 8.917 10.928 8.744 10.928 8.572 10.838 8.412 10.689 8.325L6.561 5.894ZM9.483 8.742L6.8 10.32V7.161L9.483 8.739V8.742Z"/></svg>
+            <span>60</span>
+          </span>
+          <span class="ct-stat">
+            <svg viewBox="0 0 14 12" fill="currentColor" aria-hidden="true"><path d="M6.672 2.401L6.344 2.032 6.229 1.903C5.518 1.105 4.443.733 3.391.925 1.933 1.19.875 2.459.875 3.941V4.036C.875 4.919 1.241 5.762 1.889 6.363L6.918 11.047C6.94 11.066 6.97 11.08 7 11.08 7.03 11.08 7.06 11.069 7.082 11.047L12.113 6.363C12.759 5.762 13.125 4.919 13.125 4.036V3.941C13.125 2.459 12.067 1.19 10.609.925 9.557.733 8.482 1.105 7.771 1.903L7.656 2.032 7.328 2.401C7.246 2.494 7.126 2.549 7 2.549 6.874 2.549 6.757 2.494 6.672 2.401ZM7.626.84C8.504.153 9.644-.139 10.765.063 12.638.405 14 2.037 14 3.941V4.036C14 5.021 13.642 5.967 12.999 6.702 12.906 6.806 12.811 6.907 12.707 7.003L7.675 11.687C7.654 11.709 7.629 11.728 7.604 11.747 7.432 11.881 7.219 11.952 7 11.952 6.748 11.952 6.508 11.857 6.322 11.687L1.291 7.006C1.187 6.91.091 6.809.998 6.705.358 5.967 0 5.021 0 4.036V3.941C0 2.037 1.362.405 3.235.063 4.353-.139 5.493.151 6.371.84 6.554.985 6.727 1.143 6.882 1.321L6.997 1.45 7.112 1.321C7.227 1.193 7.347 1.072 7.476.963 7.525.922 7.574.881 7.623.84H7.626Z"/></svg>
+            <span>13640</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div class="ct-info">
+        <span class="ct-name">Nayara Vigas</span>
+        <span class="ct-username">@nayvigas</span>
+        <div class="ct-bio-wrap">
+          <p class="ct-bio" id="bio">18 aninhos e t&#244; aqui pra te mostrar tudo o que eu gosto de fazer quando ningu&#233;m t&#225; olhando &#x1F608; Aqui voc&#234; vai ver conte&#250;do exclusivo, sem filtro e sem limites. Eu adoro ser safada e fazer de tudo... Se voc&#234; gosta de putaria de verdade e quer me ver sendo ousada, entra e fica. T&#244; sempre gravando coisa nova pra te deixar viciado. Vem me ver &#x1F525;</p>
+          <button class="ct-read-more" id="readMore" type="button">Ler mais</button>
+        </div>
+      </div>
+
+      <!-- Offer (inside the card, no separate border) -->
+      <div class="ct-offer-section">
+        <button class="ct-offer" id="mainOffer" type="button">
+          <span class="ct-offer-header">
+            <svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M11.505 2.993C11.347 3.053 11.241 3.204 11.241 3.372 11.241 3.541 11.347 3.692 11.505 3.752L13.49 4.497 14.234 6.481C14.294 6.639 14.445 6.745 14.614 6.745 14.782 6.745 14.933 6.639 14.993 6.481L15.738 4.497 17.723 3.752C17.881 3.692 17.986 3.541 17.986 3.372 17.986 3.204 17.881 3.053 17.723 2.993L15.738 2.248 14.993.263C14.933.105 14.782 0 14.614 0 14.445 0 14.294.105 14.234.263L13.49 2.248 11.505 2.993ZM7.205 2.575C7.114 2.375 6.913 2.248 6.696 2.248 6.478 2.248 6.278 2.375 6.186 2.575L4.331 6.58.327 8.431C.126 8.522 0 8.723 0 8.944 0 9.165.126 9.362.327 9.453L4.335 11.305 6.183 15.309C6.274 15.51 6.474 15.636 6.692 15.636 6.91 15.636 7.11 15.51 7.201 15.309L9.053 11.301 13.061 9.45C13.261 9.358 13.388 9.158 13.388 8.94 13.388 8.723 13.261 8.522 13.061 8.431L9.056 6.583 7.205 2.575ZM13.49 13.49L11.505 14.234C11.347 14.294 11.241 14.445 11.241 14.614 11.241 14.782 11.347 14.933 11.505 14.993L13.49 15.738 14.234 17.723C14.294 17.881 14.445 17.986 14.614 17.986 14.782 17.986 14.933 17.881 14.993 17.723L15.738 15.738 17.723 14.993C17.881 14.933 17.986 14.782 17.986 14.614 17.986 14.445 17.881 14.294 17.723 14.234L15.738 13.49 14.993 11.505C14.933 11.347 14.782 11.241 14.614 11.241 14.445 11.241 14.294 11.347 14.234 11.505L13.49 13.49Z"/></svg>
+            <span>Oferta de assinatura</span>
+          </span>
+          <span class="ct-testimonial">
+            <img class="ct-testimonial-avatar" src="nayara-profile.jpg" alt="" width="28" height="28"/>
+            <span class="ct-testimonial-text">Papai estou soltando essa promo&#231;&#227;o de natal pra voc&#234; me conhecer de pertinho...</span>
+          </span>
+          <span class="ct-offer-cta-wrap">
+            <span class="ct-save-badge">Economize 37%</span>
+            <span class="ct-offer-cta">Assinar agora R$&nbsp;18,90</span>
+          </span>
+          <span class="ct-offer-price">
+            <span>Pre&#231;o original</span>
+            <span class="original">R$&nbsp;29,90</span>
+          </span>
+        </button>
+      </div>
+
+      <!-- Promotions (inside the card) -->
+      <div class="ct-promos-section">
+        <button class="ct-promos-toggle open" id="promosToggle" type="button">
+          <span>Promo&#231;&#245;es</span>
+          <svg class="ct-chevron" viewBox="0 0 28 16" fill="currentColor" aria-hidden="true"><path d="M12.592.586C13.373-.195 14.642-.195 15.423.586L27.423 12.586C28.205 13.367 28.205 14.636 27.423 15.417 26.642 16.198 25.373 16.198 24.592 15.417L14.005 4.83 3.417 15.411C2.636 16.192 1.367 16.192.586 15.411-.195 14.63-.195 13.361.586 12.58L12.586.58 12.592.586Z"/></svg>
+        </button>
+        <div class="ct-promos-list" id="promosList">
+          <div class="ct-promos-inner">
+            <button class="ct-promo-btn" data-plan="plan_3meses" data-price="32.90" type="button">
+              <span>3 meses</span>
+              <span class="price">R$&nbsp;32,90</span>
+            </button>
+            <button class="ct-promo-btn" data-plan="plan_6meses" data-price="59.90" type="button">
+              <span>6 meses</span>
+              <span class="price">R$&nbsp;59,90</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Already subscriber (inside the card) -->
+      <div class="ct-subscriber-section">
+        <button class="ct-subscriber" id="subscriberBtn" type="button">J&#225; sou assinante</button>
+      </div>
+    </div><!-- /ct-main-card -->
+
+    <!-- ═══ CARD 2: Tabs ═══ -->
+    <div class="ct-tabs">
+      <div class="ct-tab-wrap">
+        <button class="ct-tab active" type="button" aria-pressed="true" style="border-radius:16px 16px 0 17px;border-bottom:2.5px solid var(--ct-accent);">
+          <span><svg viewBox="0 0 13 20" fill="currentColor" aria-hidden="true"><path d="M2.751 3.762C2.259 3.762 1.864 4.156 1.864 4.648V15.285C1.864 15.777 2.259 16.172 2.751 16.172H9.844C10.336 16.172 10.731 15.777 10.731 15.285V4.648C10.731 4.156 10.336 3.762 9.844 3.762H2.751ZM.977 4.648C.977 3.672 1.774 2.875 2.751 2.875H9.844C10.821 2.875 11.618 3.672 11.618 4.648V15.285C11.618 16.262 10.821 17.059 9.844 17.059H2.751C1.774 17.059.977 16.262.977 15.285V4.648ZM10.391.414C10.391.184 10.207 0 9.981 0H2.614C2.392 0 2.208.188 2.208.414 2.208.641 2.392.828 2.618.828H9.984C10.211.828 10.395.641 10.395.414H10.391ZM10.391 19.582C10.391 19.356 10.207 19.168 9.981 19.168H2.614C2.388 19.168 2.204 19.356 2.204 19.582 2.204 19.809 2.392 20 2.614 20H9.981C10.207 20 10.391 19.813 10.391 19.586V19.582Z"/></svg></span>
+          <span>39 Publica&#231;&#245;es</span>
+        </button>
+      </div>
+      <div class="ct-tab-wrap">
+        <button class="ct-tab" type="button" aria-pressed="false" style="border-radius:16px 16px 16px 0;border-bottom:2.5px solid transparent;">
+          <span><svg viewBox="0 0 16 14" fill="currentColor" aria-hidden="true"><path d="M14.572 4.858V11.658C14.572 12.195 14.139 12.631 13.6 12.631H1.942C1.405 12.631.97 12.198.97 11.658V4.858H14.572ZM15.542 3.886V1.944C15.544.871 14.673 0 13.6 0H1.942C.871 0 0 .871 0 1.942V11.656C0 12.726.871 13.597 1.942 13.597H13.6C14.671 13.597 15.542 12.726 15.542 11.656V4.856 4.37 3.886ZM6.561 5.894C6.412 5.807 6.224 5.807 6.072 5.892 5.921 5.977 5.825 6.139 5.825 6.314V11.172C5.825 11.345 5.918 11.507 6.072 11.595 6.226 11.682 6.41 11.68 6.561 11.592L10.689 9.164C10.838 9.076 10.928 8.917 10.928 8.744 10.928 8.572 10.838 8.412 10.689 8.325L6.561 5.894ZM9.483 8.742L6.8 10.32V7.161L9.483 8.739V8.742Z"/></svg></span>
+          <span>60 M&#237;dias</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ═══ CARD 3: Locked post ═══ -->
+    <div class="ct-post">
+      <div class="ct-post-header">
+        <div class="ct-post-header-left">
+          <img class="ct-post-header-avatar" src="nayara-profile.jpg" alt="" width="32" height="32"/>
+          <div class="ct-post-header-info">
+            <span class="ct-post-header-name">Nayara Vigas</span>
+            <span class="ct-post-header-user">@nayvigas</span>
+          </div>
+        </div>
+        <span class="ct-post-dots">
+          <svg viewBox="0 0 5 20" fill="currentColor" aria-hidden="true"><path d="M2.4 13.8C1.923 13.8 1.465 13.99 1.127 14.327.79 14.665.6 15.123.6 15.6.6 16.077.79 16.535 1.127 16.873 1.465 17.21 1.923 17.4 2.4 17.4 2.877 17.4 3.335 17.21 3.673 16.873 4.01 16.535 4.2 16.077 4.2 15.6 4.2 15.123 4.01 14.665 3.673 14.327 3.335 13.99 2.877 13.8 2.4 13.8ZM2.4 7.8C1.923 7.8 1.465 7.99 1.127 8.327.79 8.665.6 9.123.6 9.6.6 10.077.79 10.535 1.127 10.873 1.465 11.21 1.923 11.4 2.4 11.4 2.877 11.4 3.335 11.21 3.673 10.873 4.01 10.535 4.2 10.077 4.2 9.6 4.2 9.123 4.01 8.665 3.673 8.327 3.335 7.99 2.877 7.8 2.4 7.8ZM4.2 3.6C4.2 3.364 4.153 3.13 4.063 2.911 3.973 2.693 3.84 2.494 3.673 2.327 3.506 2.16 3.307 2.027 3.089 1.937 2.87 1.847 2.636 1.8 2.4 1.8 2.164 1.8 1.93 1.847 1.711 1.937 1.493 2.027 1.294 2.16 1.127 2.327.96 2.494.827 2.693.737 2.911.647 3.13.6 3.364.6 3.6.6 3.836.647 4.07.737 4.289.827 4.507.96 4.706 1.127 4.873 1.294 5.04 1.493 5.173 1.711 5.263 1.93 5.353 2.164 5.4 2.4 5.4 2.636 5.4 2.87 5.353 3.089 5.263 3.307 5.173 3.506 5.04 3.673 4.873 3.84 4.706 3.973 4.507 4.063 4.289 4.153 4.07 4.2 3.836 4.2 3.6Z"/></svg>
+        </span>
+      </div>
+      <button type="button" class="ct-locked-btn" id="lockedContent" aria-label="Desbloquear conte&#250;do">
+        <div class="ct-locked">
+          <svg class="ct-locked-pattern" viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor" aria-hidden="true">
+            <g stroke-width=".9" opacity=".28">
+              <line x1="-120" y1="-40" x2="140" y2="260"/><line x1="-98" y1="-40" x2="162" y2="260"/>
+              <line x1="-76" y1="-40" x2="184" y2="260"/><line x1="-54" y1="-40" x2="206" y2="260"/>
+              <line x1="-32" y1="-40" x2="228" y2="260"/><line x1="-10" y1="-40" x2="250" y2="260"/>
+              <line x1="12" y1="-40" x2="272" y2="260"/><line x1="34" y1="-40" x2="294" y2="260"/>
+              <line x1="56" y1="-40" x2="316" y2="260"/><line x1="78" y1="-40" x2="338" y2="260"/>
+              <line x1="100" y1="-40" x2="360" y2="260"/><line x1="122" y1="-40" x2="382" y2="260"/>
+              <line x1="144" y1="-40" x2="404" y2="260"/><line x1="166" y1="-40" x2="426" y2="260"/>
+              <line x1="188" y1="-40" x2="448" y2="260"/>
+            </g>
+            <g stroke-width="1.368" opacity=".9" transform="translate(100 118) scale(1.9) translate(-100 -118)">
+              <circle cx="26" cy="118" r="128"/><circle cx="26" cy="118" r="96"/><circle cx="26" cy="118" r="64"/>
+            </g>
+          </svg>
+          <div class="ct-locked-content">
+            <svg class="padlock" viewBox="0 0 44 50" fill="currentColor" aria-hidden="true"><path d="M21.875 3.125C27.051 3.125 31.25 7.324 31.25 12.5V18.75H12.5V12.5C12.5 7.324 16.699 3.125 21.875 3.125ZM9.375 12.5V18.75H7.813C3.496 18.75 0 22.246 0 26.563V42.188C0 46.504 3.496 50 7.813 50H35.938C40.254 50 43.75 46.504 43.75 42.188V26.563C43.75 22.246 40.254 18.75 35.938 18.75H34.375V12.5C34.375 5.596 28.779 0 21.875 0S9.375 5.596 9.375 12.5ZM7.813 21.875H35.938C38.525 21.875 40.625 23.975 40.625 26.563V42.188C40.625 44.775 38.525 46.875 35.938 46.875H7.813C5.225 46.875 3.125 44.775 3.125 42.188V26.563C3.125 23.975 5.225 21.875 7.813 21.875ZM23.438 30.469C23.438 29.609 22.734 28.906 21.875 28.906S20.313 29.609 20.313 30.469V38.281C20.313 39.141 21.016 39.844 21.875 39.844S23.438 39.141 23.438 38.281V30.469Z"/></svg>
+            <div class="ct-locked-stats">
+              <span>
+                <svg viewBox="0 0 17 14" fill="currentColor" aria-hidden="true"><path d="M3.25 1.75C2.766 1.75 2.375 2.141 2.375 2.625V9.007L4.226 7.156C4.653 6.729 5.345 6.729 5.774 7.156L7.625 9.007 11.226 5.406C11.653 4.979 12.345 4.979 12.774 5.406L14.625 7.257V2.625C14.625 2.141 14.234 1.75 13.75 1.75H3.25ZM1.5 2.625C1.5 1.66 2.285.875 3.25.875H13.75C14.715.875 15.5 1.66 15.5 2.625V11.375C15.5 12.34 14.715 13.125 13.75 13.125H3.25C2.285 13.125 1.5 12.34 1.5 11.375V2.625Z"/></svg>
+                31
+              </span>
+              <span>
+                <svg viewBox="0 0 16 14" fill="currentColor" aria-hidden="true"><path d="M14.572 4.858V11.658C14.572 12.195 14.139 12.631 13.6 12.631H1.942C1.405 12.631.97 12.198.97 11.658V4.858H14.572ZM15.542 3.886V1.944C15.544.871 14.673 0 13.6 0H1.942C.871 0 0 .871 0 1.942V11.656C0 12.726.871 13.597 1.942 13.597H13.6C14.671 13.597 15.542 12.726 15.542 11.656V4.856 4.37 3.886Z"/></svg>
+                60
+              </span>
+              <span>
+                <svg viewBox="0 0 14 12" fill="currentColor" aria-hidden="true"><path d="M7.626.84C8.504.153 9.644-.139 10.765.063 12.638.405 14 2.037 14 3.941V4.036C14 5.021 13.642 5.967 12.999 6.702L7.675 11.687C7.432 11.881 7.219 11.952 7 11.952 6.748 11.952 6.508 11.857 6.322 11.687L1.291 7.006C.187 6.91.091 6.809.998 6.705.358 5.967 0 5.021 0 4.036V3.941C0 2.037 1.362.405 3.235.063 4.353-.139 5.493.151 6.371.84L6.997 1.45 7.112 1.321C7.227 1.193 7.347 1.072 7.476.963L7.626.84Z"/></svg>
+                13640
+              </span>
+            </div>
+          </div>
+        </div>
+      </button>
+      <div class="ct-post-actions">
+        <div class="ct-post-actions-left">
+          <button class="ct-action-btn" type="button" aria-pressed="false" aria-label="Curtir">
+            <svg viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><path d="M10.484 5.612L9.969 5.032 9.788 4.83C8.671 3.575 6.982 2.991 5.328 3.291 3.038 3.708 1.375 5.702 1.375 8.031V8.181C1.375 9.569 1.951 10.893 2.969 11.838L10.871 19.198C10.906 19.229 10.953 19.25 11 19.25S11.095 19.233 11.129 19.198L19.035 11.838C20.049 10.893 20.625 9.569 20.625 8.181V8.031C20.625 5.702 18.962 3.708 16.672 3.291 15.018 2.991 13.329 3.575 12.212 4.83L12.031 5.032 11.516 5.612C11.387 5.758 11.198 5.844 11 5.844S10.618 5.758 10.484 5.612ZM11.984 3.158C13.363 2.08 15.155 1.62 16.917 1.938 19.86 2.475 22 5.04 22 8.031V8.181C22 9.728 21.437 11.215 20.427 12.371 20.281 12.534 20.131 12.693 19.968 12.843L12.061 20.204C12.027 20.238 11.988 20.268 11.95 20.298 11.679 20.509 11.344 20.621 11 20.621 10.605 20.621 10.227 20.47 9.934 20.204L2.028 12.848C1.865 12.697 1.714 12.538 1.568 12.375.563 11.215 0 9.728 0 8.181V8.031C0 5.04 2.14 2.475 5.083 1.938 6.841 1.62 8.632 2.075 10.012 3.158L10.996 4.116 11.176 3.914C11.356 3.712 11.546 3.523 11.748 3.352L11.984 3.158Z"/></svg>
+          </button>
+        </div>
+        <button class="ct-action-btn" type="button" aria-pressed="false" aria-label="Salvar">
+          <svg viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><path d="M16.973 0H6.132C4.641 0 3.425 1.233 3.425 2.75V21.274C3.425 21.523 3.558 21.755 3.777 21.875 3.996 21.996 4.258 21.987 4.464 21.854L11.554 17.278 18.644 21.854C18.756 21.966 18.881 22 19.009 22S19.233 21.97 19.336 21.914C19.551 21.794 19.688 21.562 19.688 21.274V2.75C19.688 1.233 18.472 0 16.977 0H16.973ZM18.326 20.062L11.92 15.92C11.773 15.847 11.683 15.813 11.554 15.813S11.301 15.847 11.189 15.92L4.778 20.062V2.75C4.778 1.994 5.384 1.375 6.132 1.375H16.973C17.72 1.375 18.326 1.994 18.326 2.75V20.062Z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    </div><!-- /ct-cards-col -->
+  </div><!-- /ct-content-outer -->
+</main>
+
+<!-- ── Footer ── -->
+<footer class="ct-footer">
+  <p><button class="ct-footer-report" type="button">Denunciar esta p&#225;gina</button></p>
+  <p class="ct-footer-disclaimer">O conte&#250;do, ofertas, produtos e suporte s&#227;o de responsabilidade integral e exclusiva de quem publica.</p>
+  <p class="ct-footer-copy">&copy; 2026 Todos os direitos reservados.</p>
+</footer>
+
+<!-- ── Payment Modal ── -->
+<div class="pix-overlay" id="pixOverlay">
+  <div class="pix-modal">
+    <div class="pix-header">
+      <img class="pix-header-cover" src="nayara-cover.jpg" alt="" draggable="false"/>
+      <button class="pix-close" id="pixClose" type="button" aria-label="Fechar">&#215;</button>
+      <div class="pix-header-profile">
+        <img class="pix-header-avatar" src="nayara-profile.jpg" alt="" width="56" height="56"/>
+        <div class="pix-header-info">
+          <span class="pix-header-name">Nayara Vigas</span>
+          <span class="pix-header-user">@nayvigas</span>
+        </div>
+      </div>
+    </div>
+    <div class="pix-body" id="pixBody"></div>
+  </div>
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrious@4.0.2/dist/qrious.min.js"></script>
+<script>
+(function(){
+  var CONFIG = {
+    apiBase: '',
+    botUrl: 'https://t.me/naysafadinha_bot',
+    groupUrl: 'https://nayara-vips.vercel.app/',
+    plans: {
+      plan_mensal:  { name: 'Assinatura mensal', price: 18.90 },
+      plan_3meses:  { name: '3 meses',           price: 32.90 },
+      plan_6meses:  { name: '6 meses',           price: 59.90 }
+    }
+  };
+
+  var overlay = document.getElementById('pixOverlay');
+  var pixBody = document.getElementById('pixBody');
+  var pollTimer = null;
+  var pollCount = 0;
+
+  function openModal(planKey) {
+    var plan = CONFIG.plans[planKey];
+    if (!plan) return;
+    pixBody.innerHTML = '<div class="pix-loading"><div class="pix-spinner"></div><span>Gerando Pix...</span></div>';
+    overlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    createPix(plan, planKey);
+  }
+
+  function closeModal() {
+    overlay.classList.remove('open');
+    document.body.style.overflow = '';
+    if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
+    pollCount = 0;
+  }
+
+  document.getElementById('pixClose').addEventListener('click', closeModal);
+  overlay.addEventListener('click', function(e) {
+    if (e.target === overlay) closeModal();
+  });
+
+  function createPix(plan, planKey) {
+    fetch(CONFIG.apiBase + '/api/create-pix', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ plan: planKey, amount: plan.price, description: plan.name })
+    })
+    .then(function(r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(data) {
+      if (!data.pix_code) throw new Error('no pix_code');
+      showPixModal(plan, data.pix_code, data.identifier);
+    })
+    .catch(function(err) {
+      pixBody.innerHTML =
+        '<div class="pix-loading" style="color:var(--erro-texto)">' +
+          '<p style="font-weight:600;font-size:1rem">Serviço indisponível</p>' +
+          '<p style="font-size:.8125rem;color:var(--ct-muted);text-align:center;max-width:260px;line-height:1.5">Não foi possível gerar o Pix agora. Tente novamente em alguns instantes.</p>' +
+          '<button class="pix-copy-btn" style="max-width:260px;margin-top:.5rem" onclick="location.reload()">Tentar novamente</button>' +
+        '</div>';
+    });
+  }
+
+  function showPixModal(plan, pixCode, identifier) {
+    pixBody.innerHTML =
+      '<h2 class="pix-title">Formas de pagamento</h2>' +
+      '<p class="pix-plan">' + esc(plan.name) + '</p>' +
+      '<p class="pix-price">R$ ' + plan.price.toFixed(2).replace('.', ',') + '</p>' +
+      '<div class="pix-qr-wrap"><canvas id="pixQr"></canvas></div>' +
+      '<div class="pix-code-wrap"><input type="text" class="pix-code-input" id="pixCodeInput" value="" readonly/></div>' +
+      '<button class="pix-copy-btn" id="pixCopyBtn" type="button">Copiar chave Pix</button>' +
+      '<button class="pix-check-btn" id="pixCheckBtn" type="button">' +
+        '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M14 8A6 6 0 1 1 8 2"/><path d="M8 2 10 2 M8 2 8 4"/></svg>' +
+        ' Já paguei, conferir agora</button>' +
+      '<p class="pix-disclaimer">Assim que o pagamento cair, esta tela libera sozinha.</p>';
+
+    document.getElementById('pixCodeInput').value = pixCode;
+
+    var canvas = document.getElementById('pixQr');
+    if (typeof QRious !== 'undefined') {
+      new QRious({ element: canvas, value: pixCode, size: 200, level: 'L', backgroundAlpha: 1 });
+    }
+
+    document.getElementById('pixCopyBtn').addEventListener('click', function() {
+      var btn = this;
+      navigator.clipboard.writeText(pixCode).then(function() {
+        btn.textContent = 'Copiado!';
+        btn.classList.add('copied');
+        setTimeout(function() { btn.textContent = 'Copiar chave Pix'; btn.classList.remove('copied'); }, 2500);
+      });
+    });
+
+    document.getElementById('pixCheckBtn').addEventListener('click', function() { checkPayment(identifier, this); });
+
+    pollCount = 0;
+    pollTimer = setInterval(function() {
+      pollCount++;
+      if (pollCount > 60) { clearInterval(pollTimer); pollTimer = null; return; }
+      checkSilent(identifier);
+    }, 5000);
+  }
+
+  function checkPayment(id, btn) {
+    if (btn) btn.classList.add('checking');
+    fetch(CONFIG.apiBase + '/api/check-payment/' + id)
+      .then(function(r) { return r.json(); })
+      .then(function(d) {
+        if (btn) btn.classList.remove('checking');
+        if (d.status === 'completed') { showSuccess(); return; }
+        if (btn) {
+          var svg = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M14 8A6 6 0 1 1 8 2"/><path d="M8 2 10 2 M8 2 8 4"/></svg>';
+          btn.innerHTML = svg + ' Pagamento ainda não confirmado';
+          setTimeout(function() { btn.innerHTML = svg + ' Já paguei, conferir agora'; }, 3000);
+        }
+      })
+      .catch(function() { if (btn) btn.classList.remove('checking'); });
+  }
+
+  function checkSilent(id) {
+    fetch(CONFIG.apiBase + '/api/check-payment/' + id)
+      .then(function(r) { return r.json(); })
+      .then(function(d) { if (d.status === 'completed') showSuccess(); })
+      .catch(function() {});
+  }
+
+  function showSuccess() {
+    if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
+    pixBody.innerHTML =
+      '<div class="pix-success">' +
+        '<div class="pix-success-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>' +
+        '<span class="pix-success-text">Pagamento confirmado!</span>' +
+        '<span class="pix-success-sub">Redirecionando para o grupo VIP...</span>' +
+      '</div>';
+    setTimeout(function() { location.href = CONFIG.groupUrl; }, 3000);
+  }
+
+  function esc(s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+  // ── Bio toggle ──
+  var bio = document.getElementById('bio');
+  var readMore = document.getElementById('readMore');
+  if (readMore) {
+    readMore.addEventListener('click', function() {
+      bio.classList.toggle('expanded');
+      readMore.textContent = bio.classList.contains('expanded') ? 'Ler menos' : 'Ler mais';
+    });
+  }
+
+  // ── Promos toggle ──
+  var toggle = document.getElementById('promosToggle');
+  var list = document.getElementById('promosList');
+  if (toggle) {
+    toggle.addEventListener('click', function() {
+      toggle.classList.toggle('open');
+      list.classList.toggle('collapsed');
+    });
+  }
+
+  // ── Plan clicks open payment modal ──
+  document.getElementById('mainOffer').addEventListener('click', function() { openModal('plan_mensal'); });
+  document.querySelectorAll('.ct-promo-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() { openModal(btn.getAttribute('data-plan')); });
+  });
+  document.getElementById('subscriberBtn').addEventListener('click', function() { location.href = CONFIG.groupUrl; });
+  document.getElementById('lockedContent').addEventListener('click', function() { openModal('plan_mensal'); });
+})();
+</script>
+</body>
+</html>
