@@ -1,5 +1,7 @@
 {
+  "trailingSlash": false,
   "rewrites": [
-    { "source": "/api/check-payment/:id", "destination": "/api/check-payment/[id]" }
+    { "source": "/api/check-payment/:id", "destination": "/api/check-payment/[id]" },
+    { "source": "/:username", "destination": "/index.html" }
   ]
 }
