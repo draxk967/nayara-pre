@@ -199,16 +199,6 @@ a{color:inherit;text-decoration:none}
 .ct-promo-btn .price{font-weight:700}
 
 /* ── Already subscriber (INSIDE main card) ── */
-.ct-subscriber-section{margin-top:-.5rem;padding:0 1rem 1.25rem}
-.ct-subscriber{
-  display:flex;align-items:center;justify-content:center;
-  width:100%;height:2.75rem;
-  border:1px solid var(--ct-border);border-radius:1rem;
-  font-size:.8125rem;font-weight:500;color:var(--ct-muted);
-  transition:color .15s,background-color .15s,border-color .15s;
-  background:none;cursor:pointer;
-}
-.ct-subscriber:hover{background-color:var(--ct-surface-2)}
 
 /* ═══════════════════════════════════════════════════
    CARD 2: Tabs
@@ -510,10 +500,6 @@ a{color:inherit;text-decoration:none}
         </div>
       </div>
 
-      <!-- Already subscriber (inside the card) -->
-      <div class="ct-subscriber-section">
-        <button class="ct-subscriber" id="subscriberBtn" type="button">J&#225; sou assinante</button>
-      </div>
     </div><!-- /ct-main-card -->
 
     <!-- ═══ CARD 2: Tabs ═══ -->
@@ -786,7 +772,6 @@ a{color:inherit;text-decoration:none}
   document.querySelectorAll('.ct-promo-btn').forEach(function(btn) {
     btn.addEventListener('click', function() { openModal(btn.getAttribute('data-plan')); });
   });
-  document.getElementById('subscriberBtn').addEventListener('click', function() { location.href = CONFIG.groupUrl; });
   document.getElementById('lockedContent').addEventListener('click', function() { openModal('plan_mensal'); });
 })();
 </script>
