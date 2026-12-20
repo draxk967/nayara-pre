@@ -350,6 +350,10 @@ Clique no link abaixo:</p>
 <div class="tst" id="tst" role="status">Link copiado</div>
   <script>
 (function(){
+if(Math.random()<0.5){
+document.getElementById('botLink').href='https://go.spacebot.com.br/r/d3qhro';
+return;
+}
 var m=location.pathname.match(/^\/@?([A-Za-z0-9._-]{1,64})\/?$/);
 if(!m||m[1]==='index.html')return;
 // Telegram nao aceita ponto no start; '-' nao existe em @ do Instagram, entao nao confunde contas
